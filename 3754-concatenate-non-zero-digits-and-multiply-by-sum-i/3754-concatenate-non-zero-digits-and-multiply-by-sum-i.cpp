@@ -1,17 +1,19 @@
 class Solution {
 public:
     long long sumAndMultiply(int n) {
-        string s = to_string(n);
         long long x = 0;
         long long sum = 0;
-        int digit = 0; 
-        for(int i=0;i<s.size();i++){
-            if(s[i]!='0'){
-                digit = s[i] - '0';
-                x = x * 10 + digit;
-                sum += digit;
+        long long place = 1;
+        long long digit = 0;
+        while(n>0){
+            digit = n%10;
+            if(digit!=0){
+                x+=digit*place;
+                place*=10;
+                sum+=digit;
             }
+            n/=10;
         }
-        return x * sum;
+        return x*sum;
     }
 };
