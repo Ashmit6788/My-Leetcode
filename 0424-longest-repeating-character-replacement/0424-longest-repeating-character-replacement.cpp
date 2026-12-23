@@ -6,7 +6,7 @@ public:
         int r = 0;
         int maxlen = 0;
         int maxfr = 0;
-        vector<int>hash(256,0);
+        int hash[256]={0};
         while(r<n){
             hash[s[r]]++;
             maxfr = max(maxfr,hash[s[r]]);
