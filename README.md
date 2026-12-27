@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Ashmit6788/My-Leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Ashmit6788/My-Leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ashmit6788/My-Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2574-left-and-right-sum-differences](https://github.com/Ashmit6788/My-Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2614-prime-in-diagonal](https://github.com/Ashmit6788/My-Leetcode/tree/master/2614-prime-in-diagonal) |
 | [3668-restore-finishing-order](https://github.com/Ashmit6788/My-Leetcode/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashmit6788/My-Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -415,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Ashmit6788/My-Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Ashmit6788/My-Leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Ashmit6788/My-Leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
+| [2574-left-and-right-sum-differences](https://github.com/Ashmit6788/My-Leetcode/tree/master/2574-left-and-right-sum-differences) |
 ## Number Theory
 |  |
 | ------- |
