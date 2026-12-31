@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Ashmit6788/My-Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Ashmit6788/My-Leetcode/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashmit6788/My-Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3838-weighted-word-mapping](https://github.com/Ashmit6788/My-Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Ashmit6788/My-Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Ashmit6788/My-Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ashmit6788/My-Leetcode/tree/master/3925-concatenate-array-with-reverse) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashmit6788/My-Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Ashmit6788/My-Leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ashmit6788/My-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3838-weighted-word-mapping](https://github.com/Ashmit6788/My-Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ashmit6788/My-Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashmit6788/My-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Ashmit6788/My-Leetcode/tree/master/3894-traffic-signal-color) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashmit6788/My-Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashmit6788/My-Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Ashmit6788/My-Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [3838-weighted-word-mapping](https://github.com/Ashmit6788/My-Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Ashmit6788/My-Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Ashmit6788/My-Leetcode/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ashmit6788/My-Leetcode/tree/master/3925-concatenate-array-with-reverse) |
